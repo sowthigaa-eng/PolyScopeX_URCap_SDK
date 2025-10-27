@@ -1,0 +1,18 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_src_path: urcap-generator/templates
+frontendType: angular
+hasApplicationNode: false
+hasOperatorScreen: true
+hasProgramNode: true
+hasSidebar: true
+hasSmartSkill: false
+includeDocker: true
+includeFrontend: true
+includeRos: false
+operatorScreens: weaving-operator
+programNodes: weaving-prg
+sidebarItems: weaving-sidebar
+urcapId: weaving
+urcapName: Weaving
+vendorId: weaving
+vendorName: Weaaving
